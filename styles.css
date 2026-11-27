@@ -644,3 +644,35 @@ footer {
   .nav-links .btn { padding: 10px 16px; font-size: 0.86rem; }
   :root { font-size: 16px; }
 }
+
+/* Case study chart */
+.chart { max-width: 74ch; margin: 10px auto 0; padding: 18px 18px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart .bar-before { fill: var(--accent-soft); }
+.chart .bar-after { fill: var(--accent); }
+.chart .val { font: 600 11px 'Inter', sans-serif; fill: var(--ink); }
+.chart .mon, .chart .yr { font: 500 11px 'Inter', sans-serif; fill: var(--muted); }
+.chart .axis { stroke: var(--line); stroke-width: 1; }
+.chart .mark { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; }
+.chart .note { font: 500 11px 'Inter', sans-serif; fill: var(--muted); }
+.chart figcaption { color: var(--muted); font-size: 0.82rem; margin-top: 10px; }
+
+/* Approach cards */
+.approach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 6px 0 30px; }
+.acard { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 20px; }
+.acard .big { font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.7rem, 3.4vw, 2.3rem); line-height: 1.1; color: var(--accent); }
+.acard .k { display: block; margin: 10px 0 6px; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
+.acard p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+@media (max-width: 860px) { .approach-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .approach-grid { grid-template-columns: 1fr; } }
+
+.approach-grid.two { grid-template-columns: repeat(2, 1fr); }
+.approach-grid.two .acard { border-left: 4px solid var(--accent); }
+@media (max-width: 560px) { .approach-grid.two { grid-template-columns: 1fr; } }
+
+/* Envio engine flow strip */
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 1000px; margin: 4px auto 24px; }
+.flow span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; font-size: 0.86rem; font-weight: 600; color: var(--ink); }
+.flow i { font-style: normal; color: var(--accent); font-weight: 700; }
+.sub-h { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.35rem; margin: 6px 0 0; }
+@media (max-width: 560px) { .flow i { display: none; } }
